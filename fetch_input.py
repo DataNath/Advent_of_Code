@@ -1,3 +1,3 @@
 from utils import fetch_daily_data
 
-fetch_daily_data(2024, 3)
+fetch_daily_data(2026, 1)

@@ -1,7 +1,7 @@
 import requests, os, datetime as dt
 from dotenv import load_dotenv
 
-load_dotenv("../.venv/.env")
+load_dotenv(".venv/.env")
 cookie = os.environ.get("COOKIE")
 
 year_today = dt.date.today().year
@@ -27,7 +27,7 @@ def fetch_daily_data(year=None, day=None):
 
         data = response.text.strip()
 
-        os.makedirs("inputs", exist_ok=True)
+        os.makedirs(f"inputs", exist_ok=True)
         file = open(f"inputs/Day {selected_day}.txt", 'w')
         file = file.write(data)
 
